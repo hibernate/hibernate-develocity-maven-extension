@@ -10,8 +10,6 @@ Continuous integration happens on a self-hosted Jenkins instance at https://ci.h
 
 ## Release
 
-* Go to [the release job on CI](https://ci.hibernate.org/job/hibernate-develocity-maven-extension-release/).
-* Click the "play" button (green triangle) to launch a build.
-* Input the parameters.
-* Click "Build".
-* If something doesn't work, [call for help](https://hibernate.org/community/#contribute).
+Open [Publish release or snapshot](https://github.com/hibernate/hibernate-develocity-maven-extension/actions/workflows/publish.yml),
+select the branch, choose **Release**, and enter the version. Select **Dry run** to rehearse the release.
+Follow the link in the run summary for publishing progress. See the [shared publishing guide](https://github.com/hibernate/.github/blob/main/PUBLISHING.md) for scheduling and recovery.
